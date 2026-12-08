@@ -10,10 +10,6 @@ _SPLITS = ("train_pool", "dev", "heldout")
 _PRIORITY = {"heldout": 0, "dev": 1, "train_pool": 2}
 
 
-def _number(value):
-    return type(value) in (int, float)
-
-
 def _as_int(value):
     return type(value) is int
 
@@ -149,7 +145,7 @@ def zero_std_prob(p: float, G: int) -> float:
     có cùng p. Trả float là xác suất toàn đúng cộng xác suất toàn sai.
     p bằng 0 hoặc 1, hoặc G bằng 1, cho 1.0. Với p=0.5 và G=8, trả 0.0078125.
     """
-    if not _number(p) or isinstance(p, bool) or not math.isfinite(p) or not 0.0 <= p <= 1.0:
+    if type(p) not in (int, float) or not math.isfinite(p) or not 0.0 <= p <= 1.0:
         raise ValueError("p phải hữu hạn trong [0, 1].")
     if not _as_int(G) or G < 1:
         raise ValueError("G phải là int dương.")

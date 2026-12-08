@@ -1,4 +1,4 @@
-# TODO CP4 — slide 93 bài giảng Day 22. Chọn 5 threshold dựa trên kết quả dev.
+# CP4 — slide 93 bài giảng Day 22. Threshold đã chốt trước khi đánh giá held-out.
 # Các threshold (ngưỡng) để trống. Điền số dạng tỷ lệ trước khi lock protocol.
 # Một checkpoint GRPO hoặc DAPO được nhận khi đạt cả năm điều kiện so với Base.
 # Δ = checkpoint − Base, viết dạng tỷ lệ (3 điểm phần trăm là 0.03).

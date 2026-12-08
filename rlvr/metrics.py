@@ -77,8 +77,9 @@ def paired_bootstrap(a: dict[str, float], b: dict[str, float], families: dict[st
                 drawn.append(deltas[keys[rng.randrange(len(keys))]])
         means.append(sum(drawn) / len(drawn))
     means.sort()
-    lo = means[max(0, math.ceil(0.025 * iters) - 1)]
-    hi = means[max(0, math.ceil(0.975 * iters) - 1)]
+    # p = 1/40 và 39/40; tính ceil bằng số nguyên để không lệch do sai số float.
+    lo = means[(iters + 39) // 40 - 1]
+    hi = means[(39 * iters + 39) // 40 - 1]
     return point, lo, hi
 
 
