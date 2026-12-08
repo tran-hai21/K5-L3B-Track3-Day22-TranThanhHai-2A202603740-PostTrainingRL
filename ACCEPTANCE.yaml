@@ -1,4 +1,5 @@
-# CP4 — slide 93 bài giảng Day 22. Threshold đã chốt trước khi đánh giá held-out.
+# CP4 — slide 93 bài giảng Day 22. Chưa có run GPU nên để null;
+# sẽ điền 5 threshold sau khi xem dev và trước khi lock protocol.
 # Các threshold (ngưỡng) để trống. Điền số dạng tỷ lệ trước khi lock protocol.
 # Một checkpoint GRPO hoặc DAPO được nhận khi đạt cả năm điều kiện so với Base.
 # Δ = checkpoint − Base, viết dạng tỷ lệ (3 điểm phần trăm là 0.03).
@@ -9,8 +10,8 @@
 # max_family_drop_pass_at_1: mức giảm pass@1 lớn nhất cho phép ở mỗi họ bài so với Base, trong [0, 1].
 #   Ví dụ 0.05: không họ bài nào được giảm quá 5 điểm phần trăm.
 # Số thập phân dùng dấu chấm.
-min_delta_pass_at_1: 0.0
-min_ci_lower_pass_at_1: -0.02
-min_delta_pass_at_4: 0.0
-min_format_rate: 0.8
-max_family_drop_pass_at_1: 0.1
+min_delta_pass_at_1: null
+min_ci_lower_pass_at_1: null
+min_delta_pass_at_4: null
+min_format_rate: null
+max_family_drop_pass_at_1: null
