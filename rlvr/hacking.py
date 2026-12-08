@@ -1,7 +1,5 @@
 """Quantify weak-verifier false positives and held-out inflation."""
 
-import math
-
 from .metrics import _mean
 from .verifiers import verify_final_line, weak_verifier
 
